@@ -1,4 +1,14 @@
 package com.litebank.dtos;
 
+import lombok.Getter;
+import lombok.Setter;
+import java.math.BigDecimal;
+
+@Getter
+@Setter
 public class CreateTransactionRequest {
+    private String id;
+    private TransactionType transactionType;
+    private BigDecimal amount;
+    private String accountNumber;
 }
